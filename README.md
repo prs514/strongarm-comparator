@@ -128,4 +128,4 @@ work and is not affiliated with the authors.
 
 LICENSE
 -------
-To be selected (for example, MIT).
+To be selected.
