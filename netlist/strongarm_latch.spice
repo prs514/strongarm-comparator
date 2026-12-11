@@ -1,0 +1,27 @@
+* StrongARM latch comparator - sub-circuit extracted by xschem
+* source: xschem/strongarm_latch.sch  (regenerate with scripts/export_netlist.sh)
+* pins: CLK INP INN OUTN OUTP ; VDD and VSS are global nets
+* needs nmos/pmos .model cards from the including testbench
+.subckt strongarm_latch CLK INP INN OUTN OUTP
+*.ipin CLK
+*.ipin INP
+*.ipin INN
+*.opin OUTN
+*.opin OUTP
+MP1 FN CLK VDD VDD pmos w=1u l=0.18u m=1
+MN1 FN INP TAIL VSS nmos w=1u l=0.18u m=1
+MP3 OUTN OUTP VDD VDD pmos w=1u l=0.18u m=1
+MN3 OUTN FP VSS VSS nmos w=1u l=0.18u m=1
+MP4 OUTP OUTN VDD VDD pmos w=1u l=0.18u m=1
+MN4 OUTP FN VSS VSS nmos w=1u l=0.18u m=1
+MP2 FP CLK VDD VDD pmos w=1u l=0.18u m=1
+MN2 FP INN TAIL VSS nmos w=1u l=0.18u m=1
+MTAIL TAIL CLK VSS VSS nmos w=1u l=0.18u m=1
+CFN FN VSS 8f m=1
+CFP FP VSS 8f m=1
+COP OUTP VSS 12f m=1
+CON OUTN VSS 12f m=1
+.ends
+
+.GLOBAL VDD
+.GLOBAL VSS
