@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="470" viewBox="0 0 680 470">
+<title>StrongARM latch comparator transistor-level sketch</title>
+<rect width="680" height="470" fill="#ffffff"/>
+<line x1="90" y1="60" x2="590" y2="60" stroke="#2C2C2A" stroke-width="1.2"/>
+<text x="72" y="60" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">VDD</text>
+<line x1="90" y1="30" x2="590" y2="30" stroke="#2C2C2A" stroke-width="1.2"/>
+<text x="72" y="30" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">CLK</text>
+<line x1="90" y1="400" x2="590" y2="400" stroke="#2C2C2A" stroke-width="1.2"/>
+<text x="72" y="400" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">VSS</text>
+<line x1="150" y1="60" x2="150" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="100" x2="150" y2="130" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="135" y1="115" x2="146" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="146" y1="105" x2="146" y2="125" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="150" y1="100" x2="150" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="130" x2="150" y2="140" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="146,97 154,97 150,105" fill="#2C2C2A"/>
+<text x="160" y="115" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MP1</text>
+<line x1="150" y1="130" x2="150" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<circle cx="150" cy="165" r="3" fill="#2C2C2A"/>
+<text x="140" y="149" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">FN</text>
+<line x1="150" y1="165" x2="150" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="210" x2="150" y2="240" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="135" y1="225" x2="146" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="146" y1="215" x2="146" y2="235" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="150" y1="210" x2="150" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="240" x2="150" y2="250" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="146,235 154,235 150,243" fill="#2C2C2A"/>
+<text x="160" y="225" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MN1</text>
+<line x1="150" y1="240" x2="150" y2="265" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="40" y1="225" x2="135" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<text x="28" y="225" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">INP</text>
+<line x1="135" y1="30" x2="135" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="60" x2="540" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="100" x2="540" y2="130" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="555" y1="115" x2="544" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="544" y1="105" x2="544" y2="125" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="540" y1="100" x2="540" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="130" x2="540" y2="140" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="536,97 544,97 540,105" fill="#2C2C2A"/>
+<text x="530" y="115" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MP2</text>
+<line x1="540" y1="130" x2="540" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<circle cx="540" cy="165" r="3" fill="#2C2C2A"/>
+<text x="550" y="149" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">FP</text>
+<line x1="540" y1="165" x2="540" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="210" x2="540" y2="240" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="555" y1="225" x2="544" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="544" y1="215" x2="544" y2="235" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="540" y1="210" x2="540" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="240" x2="540" y2="250" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="536,235 544,235 540,243" fill="#2C2C2A"/>
+<text x="530" y="225" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MN2</text>
+<line x1="540" y1="240" x2="540" y2="265" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="640" y1="225" x2="555" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<text x="652" y="225" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">INN</text>
+<line x1="555" y1="30" x2="555" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="265" x2="540" y2="265" stroke="#2C2C2A" stroke-width="1"/>
+<circle cx="345" cy="265" r="3" fill="#2C2C2A"/>
+<text x="345" y="281" text-anchor="middle" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">TAIL</text>
+<line x1="345" y1="265" x2="345" y2="295" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="345" y1="305" x2="345" y2="335" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="330" y1="320" x2="341" y2="320" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="341" y1="310" x2="341" y2="330" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="345" y1="305" x2="345" y2="295" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="345" y1="335" x2="345" y2="345" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="341,330 349,330 345,338" fill="#2C2C2A"/>
+<text x="355" y="320" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MTAIL</text>
+<line x1="345" y1="335" x2="345" y2="400" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="330" y1="30" x2="330" y2="320" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="290" y1="60" x2="290" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="290" y1="100" x2="290" y2="130" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="305" y1="115" x2="294" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="294" y1="105" x2="294" y2="125" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="290" y1="100" x2="290" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="290" y1="130" x2="290" y2="140" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="286,97 294,97 290,105" fill="#2C2C2A"/>
+<text x="280" y="115" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MP3</text>
+<line x1="290" y1="130" x2="290" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<circle cx="290" cy="165" r="3" fill="#2C2C2A"/>
+<text x="290" y="149" text-anchor="middle" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">OUTN</text>
+<line x1="290" y1="165" x2="290" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="290" y1="210" x2="290" y2="240" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="275" y1="225" x2="286" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="286" y1="215" x2="286" y2="235" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="290" y1="210" x2="290" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="290" y1="240" x2="290" y2="250" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="286,235 294,235 290,243" fill="#2C2C2A"/>
+<text x="300" y="225" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MN3</text>
+<line x1="290" y1="240" x2="290" y2="400" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="400" y1="60" x2="400" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="400" y1="100" x2="400" y2="130" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="385" y1="115" x2="396" y2="115" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="396" y1="105" x2="396" y2="125" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="400" y1="100" x2="400" y2="90" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="400" y1="130" x2="400" y2="140" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="396,97 404,97 400,105" fill="#2C2C2A"/>
+<text x="410" y="115" text-anchor="start" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MP4</text>
+<line x1="400" y1="130" x2="400" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<circle cx="400" cy="165" r="3" fill="#2C2C2A"/>
+<text x="400" y="149" text-anchor="middle" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2C2C2A">OUTP</text>
+<line x1="400" y1="165" x2="400" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="400" y1="210" x2="400" y2="240" stroke="#2C2C2A" stroke-width="2" stroke-linecap="round"/>
+<line x1="415" y1="225" x2="404" y2="225" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="404" y1="215" x2="404" y2="235" stroke="#2C2C2A" stroke-width="1.5"/>
+<line x1="400" y1="210" x2="400" y2="200" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="400" y1="240" x2="400" y2="250" stroke="#2C2C2A" stroke-width="1"/>
+<polygon points="396,235 404,235 400,243" fill="#2C2C2A"/>
+<text x="390" y="225" text-anchor="end" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">MN4</text>
+<line x1="400" y1="240" x2="400" y2="400" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="305" y1="115" x2="400" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="385" y1="115" x2="290" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="275" y1="225" x2="275" y2="179" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="275" y1="179" x2="540" y2="179" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="540" y1="179" x2="540" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="415" y1="225" x2="415" y2="193" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="415" y1="193" x2="150" y2="193" stroke="#2C2C2A" stroke-width="1"/>
+<line x1="150" y1="193" x2="150" y2="165" stroke="#2C2C2A" stroke-width="1"/>
+<text x="340" y="430" text-anchor="middle" dominant-baseline="central" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2C2C2A">dot = connection  ·  crossing lines without a dot = no connection</text>
+</svg>
